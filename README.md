@@ -51,8 +51,8 @@ teste_files/
 
 1.  Clone o repositório:
     ```sh
-    git clone <url-do-seu-repositorio>
-    cd <nome-da-pasta>
+    git clone <https://github.com/ArgelCostaPinto/Ransomware>
+    cd <Ransomware>
     ```
 
 2.  Instale as dependências:
