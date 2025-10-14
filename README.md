@@ -51,7 +51,7 @@ teste_files/
 
 1.  Clone o repositório:
     ```sh
-    git clone <https://github.com/ArgelCostaPinto/Ransomware>
+    git clone <https://github.com/ArgelCostaPinto>
     cd <Ransomware>
     ```
 
