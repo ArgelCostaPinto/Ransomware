@@ -15,7 +15,7 @@ Este repositório contém um par de scripts em Python que simulam o comportament
 
 ```
 teste_files/
-├── ransoware.py             # Script de criptografia
+├── ransomware.py             # Script de criptografia
 ├── descriptografar.py       # Script de descriptografia
 ├── senhas.txt               # Arquivo de exemplo para ser criptografado
 ├── dados_confidenciais.txt  # Outro arquivo de exemplo
