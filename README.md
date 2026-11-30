@@ -8,7 +8,7 @@
 
 Este repositório contém um par de scripts em Python que simulam o comportamento básico de um ransomware. O objetivo é demonstrar os conceitos de criptografia de arquivos e a importância de práticas seguras de programação e gerenciamento de chaves.
 
-- **`ransoware.py`**: Um script que criptografa arquivos de texto (`.txt`) em seu diretório.
+- **`ransomware.py`**: Um script que criptografa arquivos de texto (`.txt`) em seu diretório.
 - **`descriptografar.py`**: Um script que utiliza uma chave para reverter o processo e descriptografar os arquivos.
 
 ## 📂 Estrutura do Projeto
@@ -25,7 +25,7 @@ teste_files/
 
 ## ⚙️ Como Funciona
 
-### Criptografia (`ransoware.py`)
+### Criptografia (`ransomware.py`)
 
 1.  **Geração de Chave**: Ao ser executado pela primeira vez, o script verifica se o arquivo `chave.key` existe. Caso não exista, ele gera uma nova chave de criptografia simétrica usando a biblioteca `cryptography` e a salva.
 2.  **Busca de Arquivos**: O script varre o diretório atual em busca de todos os arquivos com a extensão `.txt`.
@@ -63,9 +63,9 @@ teste_files/
 ### Execução
 
 1.  **Criptografar os arquivos**:
-    Execute o script `ransoware.py`. Certifique-se de ter alguns arquivos `.txt` de exemplo na pasta.
+    Execute o script `ransomware.py`. Certifique-se de ter alguns arquivos `.txt` de exemplo na pasta.
     ```sh
-    python ransoware.py
+    python ransomware.py
     ```
     Você verá a mensagem "Ransomware executado com sucesso!!" e notará que o conteúdo dos seus arquivos `.txt` foi alterado e os arquivos `chave.key` e `LEIA-ME.txt` foram criados.
 
