@@ -1,4 +1,4 @@
-#Ransomware - Estudo de Caso em Python
+# Ransomware - Estudo de Caso em Python
 
 **⚠️ AVISO IMPORTANTE: Este projeto foi desenvolvido exclusivamente para fins educacionais e de estudo sobre segurança da informação. O uso indevido deste código para atividades maliciosas é ilegal e de total responsabilidade do usuário.**
 
@@ -51,8 +51,8 @@ teste_files/
 
 1.  Clone o repositório:
     ```sh
-    git clone <https://github.com/ArgelCostaPinto>
-    cd <Ransomware>
+    git clone .../ArgelCostaPinto/Ransomware
+    cd Ransomware
     ```
 
 2.  Instale as dependências:
